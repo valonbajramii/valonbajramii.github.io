@@ -1,0 +1,231 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Valon Bajrami – Full-stack developer</title>
+<meta name="description" content="Valon Bajrami, full-stack developer (.NET and React). Selected projects, skills and contact.">
+<meta property="og:title" content="Valon Bajrami – Full-stack developer">
+<meta property="og:description" content="ASP.NET Core, React and PostgreSQL. Projects built end to end, one of them in production.">
+<meta property="og:type" content="website">
+<style>
+:root{
+  --bg:#f7f8fa; --surface:#fff; --text:#1b2330; --muted:#5d6879; --line:#e1e5ec;
+  --accent:#2b6ca3; --accent-dark:#1f4e78; --chip:#e8f1f8; --radius:14px;
+}
+@media (prefers-color-scheme:dark){
+  :root{--bg:#0f141b; --surface:#171e28; --text:#e8ecf2; --muted:#9aa6b8; --line:#2a3342;
+    --accent:#6aa9dd; --accent-dark:#9cc7ee; --chip:#1f2c3b;}
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--text);font:16px/1.65 system-ui,-apple-system,"Segoe UI",sans-serif}
+a{color:var(--accent)}
+.wrap{max-width:980px;margin:0 auto;padding:0 16px}
+nav{position:sticky;top:0;z-index:10;background:color-mix(in srgb,var(--bg) 88%,transparent);backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
+nav .wrap{display:flex;justify-content:space-between;align-items:center;height:56px}
+nav strong{font-size:17px}
+nav ul{display:flex;gap:20px;list-style:none;margin:0;padding:0}
+nav ul a{text-decoration:none;color:var(--muted);font-size:15px}
+nav ul a:hover{color:var(--text)}
+.hero{display:flex;gap:36px;align-items:center;padding:64px 0 48px;flex-wrap:wrap}
+.photo{width:168px;height:168px;border-radius:50%;flex-shrink:0;overflow:hidden;background:var(--accent);color:#fff;display:flex;align-items:center;justify-content:center;font-size:54px;font-weight:700;border:4px solid var(--surface);box-shadow:0 4px 20px rgba(0,0,0,.15)}
+.photo img{width:100%;height:100%;object-fit:cover;display:block}
+.hero-text{flex:1;min-width:260px}
+.eyebrow{color:var(--accent);font-weight:600;font-size:14px;letter-spacing:.04em;text-transform:uppercase;margin:0 0 6px}
+h1{font-size:clamp(34px,6vw,52px);line-height:1.1;margin:0 0 14px}
+.lead{font-size:18px;color:var(--muted);margin:0 0 22px;max-width:56ch}
+.btns{display:flex;gap:10px;flex-wrap:wrap}
+.btn{display:inline-block;padding:10px 18px;border-radius:999px;border:1px solid var(--line);background:var(--surface);color:var(--text);text-decoration:none;font-weight:600;font-size:15px}
+.btn:hover{border-color:var(--accent)}
+.btn.primary{background:var(--accent);border-color:var(--accent);color:#fff}
+section{padding:48px 0;border-top:1px solid var(--line)}
+h2{font-size:28px;margin:0 0 24px}
+.project{background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);padding:28px;margin-bottom:28px}
+.project h3{margin:0 0 4px;font-size:22px}
+.meta{color:var(--muted);font-size:14px;margin:0 0 16px}
+.project h4{margin:18px 0 6px;font-size:13px;letter-spacing:.05em;text-transform:uppercase;color:var(--accent-dark)}
+.project p{margin:0 0 8px}
+.project ul{margin:0;padding-left:20px}
+.project li{margin-bottom:4px}
+.chips{display:flex;flex-wrap:wrap;gap:8px;margin-top:18px;padding:0;list-style:none}
+.chips li{background:var(--chip);color:var(--accent-dark);padding:3px 12px;border-radius:999px;font-size:13px;font-weight:600;margin:0}
+.gallery{display:grid;grid-template-columns:repeat(auto-fill,minmax(210px,1fr));gap:12px;margin-top:20px}
+.shot{margin:0}
+.shot button{display:block;width:100%;padding:0;border:1px solid var(--line);border-radius:10px;overflow:hidden;background:var(--chip);cursor:zoom-in;aspect-ratio:16/10}
+.shot img{width:100%;height:100%;object-fit:cover;object-position:top;display:block}
+.shot figcaption{font-size:13px;color:var(--muted);margin-top:4px}
+.shot.missing button{cursor:default;display:flex;align-items:center;justify-content:center;color:var(--muted);font-size:13px;padding:8px;text-align:center}
+.skills{display:grid;grid-template-columns:repeat(auto-fit,minmax(210px,1fr));gap:16px}
+.skill{background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);padding:20px}
+.skill h3{margin:0 0 8px;font-size:16px}
+.skill p{margin:0;color:var(--muted);font-size:15px}
+.contact{background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);padding:28px}
+.contact p{margin:0 0 16px;color:var(--muted)}
+footer{padding:28px 0 40px;color:var(--muted);font-size:14px;border-top:1px solid var(--line)}
+dialog{border:0;padding:0;background:transparent;max-width:min(1100px,94vw)}
+dialog::backdrop{background:rgba(0,0,0,.75)}
+dialog img{max-width:100%;max-height:88vh;border-radius:10px;display:block}
+@media(max-width:560px){nav ul{gap:14px}.hero{padding-top:40px}.project{padding:20px}}
+</style>
+</head>
+<body>
+
+<nav><div class="wrap">
+  <strong>Valon Bajrami</strong>
+  <ul>
+    <li><a href="#projects">Projects</a></li>
+    <li><a href="#skills">Skills</a></li>
+    <li><a href="#contact">Contact</a></li>
+  </ul>
+</div></nav>
+
+<main class="wrap">
+
+<header class="hero">
+  <div class="photo" id="photo"><img src="images/profile.jpg" alt="Photo of Valon Bajrami"></div>
+  <div class="hero-text">
+    <p class="eyebrow">Full-stack developer · .NET and React</p>
+    <h1>Valon Bajrami</h1>
+    <p class="lead">I build web applications with ASP.NET Core, React and PostgreSQL, from understanding the problem to running it in production. About three years of experience, the last projects mostly on my own.</p>
+    <div class="btns">
+      <a class="btn primary" href="mailto:valon-bajrami@outlook.com">Email me</a>
+      <a class="btn" href="https://github.com/valonbajramii">GitHub</a>
+      <a class="btn" href="https://www.linkedin.com/in/valon-bajrami-1a3524306">LinkedIn</a>
+      <a class="btn" href="cv/Valon-Bajrami-CV.pdf">Download CV</a>
+    </div>
+  </div>
+</header>
+
+<section id="projects">
+  <h2>Projects</h2>
+
+  <article class="project">
+    <h3>Hospital administration application</h3>
+    <p class="meta">Solo developer · In production since October 2026 · German and English interface</p>
+    <p>A private hospital replaced its Excel files with a web application for staff, doctors and billing. I designed, built and run it myself.</p>
+
+    <h4>What it does</h4>
+    <ul>
+      <li>Employee records with per-weekday work schedules, public holidays and an annual leave balance</li>
+      <li>Clinics, shifts and a monthly duty roster, with a print view that becomes the PDF the staff hang up</li>
+      <li>Billing documents per doctor and month, with payment dates and a printable overview</li>
+      <li>Document uploads, duplicate detection and search</li>
+    </ul>
+
+    <h4>A problem I enjoyed</h4>
+    <p>Updating a live system that holds real data. One release brought seven database migrations. I tested it against a copy first, took a backup, deployed, and checked the record counts afterwards. Nothing was lost.</p>
+
+    <h4>Running it</h4>
+    <p>Docker Compose on a Swiss VPS, automatic HTTPS, encrypted nightly backups to a second location, and a daily health-check script.</p>
+
+    <ul class="chips">
+      <li>ASP.NET Core 8</li><li>React</li><li>TypeScript</li><li>PostgreSQL</li><li>EF Core</li><li>JWT</li><li>Docker</li><li>Caddy</li>
+    </ul>
+
+    <div class="gallery">
+      <figure class="shot"><button type="button"><img src="images/hospital-dashboard.png" alt="Dashboard" loading="lazy"></button><figcaption>Dashboard</figcaption></figure>
+      <figure class="shot"><button type="button"><img src="images/hospital-roster.png" alt="Duty roster" loading="lazy"></button><figcaption>Duty roster</figcaption></figure>
+      <figure class="shot"><button type="button"><img src="images/hospital-leave.png" alt="Leave and working time" loading="lazy"></button><figcaption>Leave and working time</figcaption></figure>
+      <figure class="shot"><button type="button"><img src="images/hospital-billing.png" alt="Billing" loading="lazy"></button><figcaption>Billing</figcaption></figure>
+    </div>
+    <p class="meta" style="margin-top:10px">Screenshots use made-up demo data.</p>
+  </article>
+
+  <article class="project">
+    <h3>SameWay</h3>
+    <p class="meta">Solo developer · For a client in Switzerland · Not launched yet</p>
+    <p>A peer-to-peer delivery platform. People who need something transported get connected with people already travelling in that direction.</p>
+
+    <h4>What I built</h4>
+    <ul>
+      <li>The React frontend, the .NET backend and the database</li>
+      <li>Authentication and real-time chat (SignalR)</li>
+      <li>Map-based browsing of delivery opportunities</li>
+    </ul>
+
+    <h4>What I learned</h4>
+    <p>The Figma designs showed how it should look, but much of the behaviour was undefined. I worked out how the product should actually behave and clarified the real business decisions with the client.</p>
+
+    <ul class="chips">
+      <li>ASP.NET Core 8</li><li>React</li><li>PostgreSQL</li><li>SignalR</li><li>Maps</li>
+    </ul>
+
+    <div class="gallery">
+      <figure class="shot"><button type="button"><img src="images/sameway-map.png" alt="Map view" loading="lazy"></button><figcaption>Map view</figcaption></figure>
+      <figure class="shot"><button type="button"><img src="images/sameway-chat.png" alt="In-app chat" loading="lazy"></button><figcaption>In-app chat</figcaption></figure>
+    </div>
+  </article>
+
+  <article class="project">
+    <h3>RentEM</h3>
+    <p class="meta">Team of about four · 3VDSolutions · 2022–2024 · Internal project, no public code</p>
+    <p>A car rental platform. I worked on backend APIs and frontend features around users, vehicles and bookings, and wrote unit tests.</p>
+    <ul class="chips">
+      <li>ASP.NET Core</li><li>React</li><li>PostgreSQL</li><li>Unit tests</li>
+    </ul>
+  </article>
+</section>
+
+<section id="skills">
+  <h2>Skills</h2>
+  <div class="skills">
+    <div class="skill"><h3>Backend</h3><p>C#, ASP.NET Core, Entity Framework Core, REST APIs, JWT authentication, SignalR</p></div>
+    <div class="skill"><h3>Frontend</h3><p>React, TypeScript, JavaScript, HTML and CSS, responsive layouts, print styles</p></div>
+    <div class="skill"><h3>Data and operations</h3><p>PostgreSQL, migrations, Docker Compose, Linux VPS, Caddy, backups, Git</p></div>
+    <div class="skill"><h3>Learning now</h3><p>Unit and end-to-end testing for my own projects, CI pipelines</p></div>
+  </div>
+</section>
+
+<section id="contact">
+  <h2>Contact</h2>
+  <div class="contact">
+    <p>I am looking for a full-stack role in a strong engineering team. The easiest way to reach me is email.</p>
+    <div class="btns">
+      <a class="btn primary" href="mailto:valon-bajrami@outlook.com">valon-bajrami@outlook.com</a>
+      <a class="btn" href="https://github.com/valonbajramii">github.com/valonbajramii</a>
+      <a class="btn" href="https://www.linkedin.com/in/valon-bajrami-1a3524306">LinkedIn</a>
+    </div>
+  </div>
+</section>
+
+</main>
+
+<footer><div class="wrap">© <span id="year"></span> Valon Bajrami</div></footer>
+
+<dialog id="lightbox"><img alt=""></dialog>
+
+<script>
+document.getElementById('year').textContent = new Date().getFullYear();
+
+// Profile photo: fall back to initials if images/profile.jpg is missing
+(function(){
+  var box = document.getElementById('photo');
+  var img = box.querySelector('img');
+  function fallback(){ box.textContent = 'VB'; }
+  img.addEventListener('error', fallback);
+  if (img.complete && img.naturalWidth === 0) fallback();
+})();
+
+// Screenshots: placeholder if the file is missing, click to enlarge otherwise
+var dlg = document.getElementById('lightbox');
+document.querySelectorAll('.shot').forEach(function(fig){
+  var img = fig.querySelector('img');
+  var btn = fig.querySelector('button');
+  function missing(){
+    fig.classList.add('missing');
+    btn.textContent = 'Screenshot coming soon';
+  }
+  img.addEventListener('error', missing);
+  if (img.complete && img.naturalWidth === 0) missing();
+  btn.addEventListener('click', function(){
+    if (fig.classList.contains('missing')) return;
+    dlg.querySelector('img').src = img.src;
+    dlg.querySelector('img').alt = img.alt;
+    dlg.showModal();
+  });
+});
+dlg.addEventListener('click', function(){ dlg.close(); });
+</script>
+</body>
+</html>
